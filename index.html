@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fun To-Do App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+
+    <h2 class="heading">Stay Productive & Have Fun!</h2>
+
+    <!-- Wrap both cards -->
+    <div class="wrapper">
+      <!-- To-Do List -->
+      <div class="container">
+        <h1>My To-Do List 📝</h1>
+        <div class="input-group">
+          <input type="text" id="task-input" placeholder="Add a new task..." />
+          <button id="add-btn"><i class="fas fa-plus"></i></button>
+        </div>
+        <ul id="task-list"></ul>
+        <button id="darkToggle" class="dark-toggle">🌙 Toggle Mode</button>
+      </div>
+
+      <!-- Typing Game -->
+      <div class="typing-box">
+        <h2>🎯 Typing Speed Game</h2>
+        <p id="sentence">The quick brown fox jumps over the lazy dog.</p>
+        <input type="text" id="typing-input" placeholder="Start typing..." />
+        <div id="typing-stats">WPM: 0 | Accuracy: 100%</div>
+        <button id="restart-typing">⟳ Restart</button>
+      </div>
+    </div>
+
+    <!-- Popups & Toasts -->
+    <div id="completion-popup">
+      🎉 Hurrah! All tasks done for the day. Enjoy your day! 🎉
+    </div>
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
